@@ -1,0 +1,6 @@
+.env
+lib/*.jar
+*.class
+__pycache__/
+generate_log.txt
+fetch_log.txt
