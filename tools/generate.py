@@ -16,8 +16,9 @@ the JDK. The types listed under "Provided" already exist in the same package; do
 {problem}
 
 Provided:
-{provided}"""
-SCHEMA = {"type": "OBJECT", "properties": {"code": {"type": "STRING"}}, "required": ["code"]}
+{provided}
+
+Reply with the whole file in one ```java code block."""
 
 
 def env():
@@ -48,15 +49,19 @@ def pick_model(key):
 
 def ask(key, model, prompt, temperature):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": {
-        "temperature": temperature, "responseMimeType": "application/json", "responseSchema": SCHEMA}}).encode()
+    # Plain text, not JSON mode: in JSON mode the model packed whole files onto one line (so a // comment swallowed
+    # the rest) and escape sequences like '\\n' were decoded twice. See reviews/round1.md.
+    body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                       "generationConfig": {"temperature": temperature}}).encode()
     for attempt in range(9):
         req = urllib.request.Request(url, data=body, method="POST",
                                      headers={"Content-Type": "application/json", "x-goog-api-key": key})
         try:
             with urllib.request.urlopen(req, timeout=300) as r:
                 data = json.load(r)
-            return json.loads("".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"]))["code"]
+            text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+            m = re.search(r"```(?:java)?\s*\n(.*?)```", text, re.DOTALL)
+            return m.group(1) if m else text
         except urllib.error.HTTPError as e:
             detail = e.read().decode()[:300]
             if e.code == 429 and "per day" in detail.lower():
@@ -64,7 +69,7 @@ def ask(key, model, prompt, temperature):
             if e.code in (429, 500, 503) and attempt < 8:
                 time.sleep(min(90, 5 * 2 ** attempt)); continue
             raise SystemExit(f"Gemini error {e.code}: {detail}")
-        except (urllib.error.URLError, TimeoutError, ConnectionError, KeyError, IndexError, json.JSONDecodeError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, KeyError, IndexError):
             time.sleep(10)
     raise SystemExit("Gemini unreachable")
 
@@ -73,6 +78,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--attempts", type=int, default=3)
     ap.add_argument("--temperature", type=float, default=0.7)
+    ap.add_argument("--tag", default="", help="suffix for the output folder, e.g. r2")
     a = ap.parse_args()
     key = env()
     model = os.environ.get("GEMINI_MODEL") or pick_model(key)
@@ -84,7 +90,7 @@ def main():
         prompt = PROMPT.format(file=file, package=package, problem=(pdir / "problem.md").read_text(encoding="utf-8"),
                                provided=provided)
         for i in range(1, a.attempts + 1):
-            out = ROOT / "generated" / model / pdir.name / f"a{i}" / file
+            out = ROOT / "generated" / (model + (f"-{a.tag}" if a.tag else "")) / pdir.name / f"a{i}" / file
             if out.exists():
                 continue
             code = ask(key, model, prompt, a.temperature)

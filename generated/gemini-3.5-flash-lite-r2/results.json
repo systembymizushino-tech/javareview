@@ -1,0 +1,305 @@
+[
+ {
+  "problem": "P01",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P01",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P01",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P02",
+  "compiled": true,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P02",
+  "compiled": true,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P02",
+  "compiled": true,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P03",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P03",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P03",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P04",
+  "compiled": true,
+  "passed": 8,
+  "total": 8,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P04",
+  "compiled": true,
+  "passed": 8,
+  "total": 8,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P04",
+  "compiled": true,
+  "passed": 8,
+  "total": 8,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P05",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P05",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P05",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P06",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P06",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P06",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P07",
+  "compiled": true,
+  "passed": 8,
+  "total": 8,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P07",
+  "compiled": true,
+  "passed": 7,
+  "total": 8,
+  "failed": [
+   {
+    "test": "malformedQuotes",
+    "message": "Expected javareview.p07.CsvException to be thrown, but nothing was thrown."
+   }
+  ],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P07",
+  "compiled": true,
+  "passed": 0,
+  "total": 8,
+  "failed": [
+   {
+    "test": "lineNumbersCountLinesInsideQuotes",
+    "message": "Expected javareview.p07.CsvException to be thrown, but nothing was thrown."
+   },
+   {
+    "test": "malformedQuotes",
+    "message": "Expected javareview.p07.CsvException to be thrown, but nothing was thrown."
+   },
+   {
+    "test": "quotedFields",
+    "message": "expected: <[[x,y, say \"hi\", two lines]]> but was: <[]>"
+   },
+   {
+    "test": "simpleRecords",
+    "message": "expected: <[[a, b], [c, d]]> but was: <[]>"
+   },
+   {
+    "test": "blankLineInTheMiddleIsAnEmptyRecord",
+    "message": "expected: <[[a], [], [b]]> but was: <[]>"
+   },
+   {
+    "test": "emptyFieldsAndEmptyInput",
+    "message": "expected: <[[, , ]]> but was: <[]>"
+   },
+   {
+    "test": "unterminatedQuoteReportsTheLineWhereTheFieldStarted",
+    "message": "Expected javareview.p07.CsvException to be thrown, but nothing was thrown."
+   },
+   {
+    "test": "worksWithReadersWithoutMarkAndDoesNotCloseThem",
+    "message": "expected: <[[a\"b, c], [d, e]]> but was: <[]>"
+   }
+  ],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P08",
+  "compiled": true,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   {
+    "test": "changesDuringPublishTakeEffectNextTime",
+    "message": "expected: <2> but was: <1>"
+   }
+  ],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P08",
+  "compiled": true,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   {
+    "test": "changesDuringPublishTakeEffectNextTime",
+    "message": "expected: <2> but was: <1>"
+   }
+  ],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P08",
+  "compiled": true,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   {
+    "test": "changesDuringPublishTakeEffectNextTime",
+    "message": "expected: <2> but was: <1>"
+   }
+  ],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P09",
+  "compiled": true,
+  "passed": 7,
+  "total": 8,
+  "failed": [
+   {
+    "test": "exhaustedAttemptsThrowLastWithEarlierSuppressed",
+    "message": "expected: <[attempt 1, attempt 2]> but was: <[]>"
+   }
+  ],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P09",
+  "compiled": true,
+  "passed": 8,
+  "total": 8,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P09",
+  "compiled": true,
+  "passed": 7,
+  "total": 8,
+  "failed": [
+   {
+    "test": "exhaustedAttemptsThrowLastWithEarlierSuppressed",
+    "message": "expected: <[attempt 1, attempt 2]> but was: <[]>"
+   }
+  ],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P10",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P10",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P10",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a3"
+ }
+]

@@ -1,0 +1,321 @@
+[
+ {
+  "problem": "P01",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P01",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P01",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P02",
+  "compiled": true,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P02",
+  "compiled": true,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P02",
+  "compiled": true,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P03",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P03",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P03",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P04",
+  "compiled": false,
+  "compile_errors": [
+   "generated/gemini-3.5-flash-lite/P04/a1/TokenBucket.java:1: error: reached end of file while parsing"
+  ],
+  "passed": 0,
+  "total": 0,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P04",
+  "compiled": true,
+  "passed": 8,
+  "total": 8,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P04",
+  "compiled": false,
+  "compile_errors": [
+   "generated/gemini-3.5-flash-lite/P04/a3/TokenBucket.java:1: error: reached end of file while parsing"
+  ],
+  "passed": 0,
+  "total": 0,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P05",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P05",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P05",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P06",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P06",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P06",
+  "compiled": true,
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P07",
+  "compiled": true,
+  "passed": 4,
+  "total": 8,
+  "failed": [
+   {
+    "test": "quotedFields",
+    "message": "Quote inside unquoted field (line 1)"
+   },
+   {
+    "test": "blankLineInTheMiddleIsAnEmptyRecord",
+    "message": "expected: <[[a], [], [b]]> but was: <[[a], [b]]>"
+   },
+   {
+    "test": "emptyFieldsAndEmptyInput",
+    "message": "expected: <[[]]> but was: <[[], []]>"
+   },
+   {
+    "test": "worksWithReadersWithoutMarkAndDoesNotCloseThem",
+    "message": "expected: <[[a\"b, c], [d, e]]> but was: <[[a\"bc], [d, e]]>"
+   }
+  ],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P07",
+  "compiled": false,
+  "compile_errors": [
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:1: error: illegal line end in character literal",
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:2: error: illegal line end in character literal",
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:3: error: unclosed character literal",
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:3: error: not a statement",
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:3: error: ';' expected",
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:3: error: illegal line end in character literal",
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:4: error: illegal line end in character literal",
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:5: error: unclosed character literal",
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:5: error: not a statement",
+   "generated/gemini-3.5-flash-lite/P07/a2/Csv.java:5: error: ';' expected"
+  ],
+  "passed": 0,
+  "total": 0,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P07",
+  "compiled": false,
+  "compile_errors": [
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:1: error: illegal line end in character literal",
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:2: error: illegal line end in character literal",
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:3: error: unclosed character literal",
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:3: error: illegal line end in character literal",
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:4: error: unclosed character literal",
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:4: error: illegal line end in character literal",
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:4: error: not a statement",
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:5: error: ';' expected",
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:5: error: illegal line end in character literal",
+   "generated/gemini-3.5-flash-lite/P07/a3/Csv.java:6: error: unclosed character literal"
+  ],
+  "passed": 0,
+  "total": 0,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P08",
+  "compiled": true,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   {
+    "test": "changesDuringPublishTakeEffectNextTime",
+    "message": "expected: <2> but was: <1>"
+   }
+  ],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P08",
+  "compiled": false,
+  "compile_errors": [
+   "generated/gemini-3.5-flash-lite/P08/a2/EventBus.java:1: error: cannot find symbol",
+   "generated/gemini-3.5-flash-lite/P08/a2/EventBus.java:1: error: unsubscribe() in HandlerEntry cannot implement unsubscribe() in Subscription"
+  ],
+  "passed": 0,
+  "total": 0,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P08",
+  "compiled": true,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   {
+    "test": "changesDuringPublishTakeEffectNextTime",
+    "message": "expected: <2> but was: <1>"
+   }
+  ],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P09",
+  "compiled": false,
+  "compile_errors": [
+   "generated/gemini-3.5-flash-lite/P09/a1/Retry.java:1: error: class, interface, enum, or record expected"
+  ],
+  "passed": 0,
+  "total": 0,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P09",
+  "compiled": false,
+  "compile_errors": [
+   "generated/gemini-3.5-flash-lite/P09/a2/Retry.java:1: error: not a statement",
+   "generated/gemini-3.5-flash-lite/P09/a2/Retry.java:1: error: ';' expected",
+   "generated/gemini-3.5-flash-lite/P09/a2/Retry.java:1: error: '(' or '[' expected",
+   "generated/gemini-3.5-flash-lite/P09/a2/Retry.java:1: error: illegal start of type",
+   "generated/gemini-3.5-flash-lite/P09/a2/Retry.java:1: error: <identifier> expected",
+   "generated/gemini-3.5-flash-lite/P09/a2/Retry.java:1: error: illegal start of type"
+  ],
+  "passed": 0,
+  "total": 0,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P09",
+  "compiled": false,
+  "compile_errors": [
+   "generated/gemini-3.5-flash-lite/P09/a3/Retry.java:1: error: class, interface, enum, or record expected"
+  ],
+  "passed": 0,
+  "total": 0,
+  "failed": [],
+  "attempt": "a3"
+ },
+ {
+  "problem": "P10",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a1"
+ },
+ {
+  "problem": "P10",
+  "compiled": true,
+  "passed": 5,
+  "total": 5,
+  "failed": [],
+  "attempt": "a2"
+ },
+ {
+  "problem": "P10",
+  "compiled": false,
+  "compile_errors": [
+   "generated/gemini-3.5-flash-lite/P10/a3/WordCount.java:1: error: illegal start of expression",
+   "generated/gemini-3.5-flash-lite/P10/a3/WordCount.java:1: error: class, interface, enum, or record expected"
+  ],
+  "passed": 0,
+  "total": 0,
+  "failed": [],
+  "attempt": "a3"
+ }
+]
